@@ -1,0 +1,23 @@
+name: 'dbt_poc'
+version: '1.0.0'
+config-version: 2
+
+profile: 'dbt_poc'
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  dbt_poc:
+    +materialized: table
+    staging:
+      +materialized: view
+      # Don't override schema - use default from profile
+    marts:
+      +materialized: table
+      # Don't override schema - use default from profile

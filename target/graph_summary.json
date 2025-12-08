@@ -1,0 +1,1 @@
+{"_invocation_id": "646d3c94-fc62-411d-a238-82c80cafeb0d", "linked": {"0": {"name": "model.dbt_poc.dim_results", "type": "model"}, "1": {"name": "model.dbt_poc.stg_source_data", "type": "model", "succ": [0]}}}
